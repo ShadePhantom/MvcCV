@@ -1,0 +1,19 @@
+﻿@model MvcCV.Models.Entity.TblSertifikalarim
+@{
+    ViewBag.Title = "SertifikaGetir";
+    Layout = "~/Views/Shared/AdminLayout.cshtml";
+}
+<br />
+<h2> Sertifika Düzenleme Sayfası</h2>
+<div class="resume-section-content">
+    <form method="post">
+        @Html.Label("Açıklama")
+        @Html.TextBoxFor(x => x.Aciklama, new { @class = "form-control" })
+        <br />
+        @Html.Label("Tarih")
+        @Html.TextBoxFor(x => x.Tarih, new { @class = "form-control" })
+        <br />
+        <button class="btn btn-warning">Güncelle</button>
+        <a href="/Sertifika/SertifikaSil/@ViewBag.d" class="btn btn-danger">Sil</a>
+    </form>
+</div>

@@ -1,0 +1,20 @@
+﻿@using MvcCV.Models.Entity
+@model List<TblAdmin>
+@{
+    ViewBag.Title = "AdminEkle";
+    Layout = "~/Views/Shared/AdminLayout.cshtml";
+}
+<br />
+<h2>Yeni Admin Ekleme Sayfası</h2>
+<div class="resume-section-content">
+    <form method="post">
+        <label>Kullanıcı Adı</label>
+        <input type="text" class="form-control" name="KullaniciAdi" placeholder="Kullanıcı Adını Giriniz" />
+        <label>Şifrenizi Giriniz</label>
+        <input type="text" class="form-control" name="Sifre" placeholder="Yeni Sifreyi Yazınız" />
+        <br />
+        <button class="btn btn-primary">Admini Ekle</button>
+    </form>
+</div>
+
+

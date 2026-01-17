@@ -1,0 +1,35 @@
+﻿@model MvcCV.Models.Entity.TblEgitimlerim
+    @{
+        ViewBag.Title = "EgitimEkle";
+        Layout = "~/Views/Shared/AdminLayout.cshtml";
+    }
+    <br />
+    <h2> Eğitim Bilgisi Ekleme Sayfası</h2>
+    <div class="resume-section-content">
+        <form method="post">
+            @Html.Label("Eğitim Adı")
+            @Html.TextBoxFor(x => x.Baslik, new { @class = "form-control" })
+            @Html.ValidationMessageFor(x => x.Baslik, "",new {@style ="color:red"})
+            <br />
+            @Html.Label("Açıklama 1")
+            @Html.TextBoxFor(x => x.AltBaslik1, new { @class = "form-control" })
+            @Html.ValidationMessageFor(x => x.AltBaslik1, "", new { @style = "color:red" })
+            <br />
+            @Html.Label("Açıklama 2")
+            @Html.TextBoxFor(x => x.AltBaslik2, new { @class = "form-control" })
+            @Html.ValidationMessageFor(x => x.AltBaslik2, "", new { @style = "color:red" })
+            <br />
+            @Html.Label("GNO")
+            @Html.TextBoxFor(x => x.GNO, new { @class = "form-control" })
+            <br />
+            @Html.Label("Tarih")
+            @Html.TextBoxFor(x => x.Tarih, new { @class = "form-control" })
+            @Html.ValidationMessageFor(x => x.Tarih, "", new { @style = "color:red" })
+            <br />
+            <button class="btn btn-primary">Yeni Eğitim Bilgisi Ekle</button>
+        </form>
+    </div>
+
+
+
+

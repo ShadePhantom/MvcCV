@@ -1,0 +1,11 @@
+﻿@using MvcCV.Models.Entity
+@model List<TblSertifikalarim>
+
+@foreach (var x in Model)
+{
+   <li>
+       <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
+       @x.Aciklama
+   </li>
+}
+

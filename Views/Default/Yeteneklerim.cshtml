@@ -1,0 +1,10 @@
+﻿@using MvcCV.Models.Entity
+@model List<TblYeteneklerim>
+
+@foreach (var x in Model)
+{
+    <li>
+        <span class="fa-li"><i class="fas fa-check"></i></span>
+         @x.Yetenek
+    </li>
+}

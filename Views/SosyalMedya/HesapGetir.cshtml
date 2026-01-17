@@ -1,0 +1,22 @@
+﻿@model MvcCV.Models.Entity.TblSosyalMedya
+@{
+    ViewBag.Title = "SayfaGetir";
+    Layout = "~/Views/Shared/AdminLayout.cshtml";
+}
+<br />
+<h2> Sosyal Medya Hesap Düzenleme Sayfası</h2>
+<div class="resume-section-content">
+    <form method="post">
+        @Html.Label("Ad")
+        @Html.TextBoxFor(x => x.Ad, new { @class = "form-control" })
+        <br />
+        @Html.Label("Link")
+        @Html.TextBoxFor(x => x.Link, new { @class = "form-control" })
+        <br />
+        @Html.Label("ikon")
+        @Html.TextBoxFor(x => x.ikon, new { @class = "form-control" })
+        <br />
+        <button class="btn btn-warning">Güncelle</button>
+    </form>
+</div>
+

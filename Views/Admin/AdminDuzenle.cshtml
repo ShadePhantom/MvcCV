@@ -1,0 +1,24 @@
+﻿@model MvcCV.Models.Entity.TblAdmin
+@{
+    ViewBag.Title = "AdminDuzenle";
+    Layout = "~/Views/Shared/AdminLayout.cshtml";
+}
+<br />
+<h2> Admin Düzenleme Sayfası</h2>
+<div class="resume-section-content">
+    <form method="post">
+        @Html.Label("Admin ID")
+        @Html.TextBoxFor(x => x.ID, new { @class = "form-control" })
+        <br />
+        @Html.Label("Kullanıcı Adı")
+        @Html.TextBoxFor(x => x.KullaniciAdi, new { @class = "form-control" })
+        <br />
+        @Html.Label("Sifre")
+        @Html.TextBoxFor(x => x.Sifre, new { @class = "form-control" })
+        <br />
+        <button class="btn btn-primary">Admin Bilgisini Güncelle</button>
+    </form>
+</div>
+
+
+
